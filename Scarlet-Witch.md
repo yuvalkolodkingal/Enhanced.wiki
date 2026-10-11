@@ -51,7 +51,7 @@ On anyone else the crown is just a crown.
 | 1 | **R** (hold) | Chaos Energy Beam | A glowing, crackling red beam from Wanda's hand. |
 | 2 | **G** (toggle) | Enhanced Flight | Fast, smooth flight with red energy around both hands. |
 | 3 | **V** | Telekinesis | Lift creatures, dropped items **or blocks**, move them with your gaze, then launch them. |
-| 4 | **B** (hold) | Chaos Shield | A red glowing sphere that stops projectiles and softens explosions. It takes time to form, wears out and can shatter. |
+| 4 | **B** (hold) | Chaos Shield | A red glowing sphere that stops projectiles and melee blows and softens explosions. It takes time to form, wears out and can shatter. |
 | 5 | **N** | The Hex | A giant red energy dome that only Wanda controls. |
 
 ### 1. Chaos Energy Beam
@@ -88,7 +88,8 @@ On anyone else the crown is just a crown.
   * **It has to recharge** before she can raise it again: **6 seconds** after it drops (when she lets go of B, or when she is too hungry), **15 seconds** if it shattered or was held to its limit. While it recharges, the HUD counts down and B does nothing.
 * **Blocks every projectile** it meets while it is up: arrows, tridents, Ghast and Blaze fireballs, Wither skulls, shulker bullets, potions and snowballs. Projectiles disintegrate on the sphere. Each one costs the shield what it would have done to Wanda: an arrow its damage at its speed (about 4 to 6 points), a trident 8, a fireball 6, a thrown Mjolnir, Stormbreaker, dagger or iron shard its own damage, and 2 for anything else. The projectile that breaks the shield is still stopped. A thrown Mjolnir or Stormbreaker is one of a kind, so it is not destroyed: the shield turns it round and it flies home to Thor. So does a fragment of a shattered Mjolnir that is sent at her (the shield pays what its strike would have done, 6), while a fragment already flying home passes through.
 * **Stops Thor's lightning beam.** The sphere is solid to a beam as it is to an arrow: the beam ends on its surface (that is where it is drawn to), Wanda is not touched, nothing beyond the sphere is hit (and no lightning arcs on from it), and the shield pays the beam's damage for every hit: 2 bare-handed, 4 with Mjolnir or Stormbreaker, 6 with the God of Thunder on top. The beam that breaks the shield is stopped too. Lightning Thor sends at her from inside the sphere, or that leaps from a blow of his, is stopped and paid for in the same way. A shield that is still forming stops nothing, and on a server with PvP off the beam costs the shield nothing.
-* **Explosion damage is reduced by 75%.** The 75% the shield takes away is what wears it down. If less strength is left than that, the shield shatters and the rest gets through. Melee blows are not stopped.
+* **Stops melee blows too.** Close in is no way round it: a swung sword, a fist, a zombie's or a Warden's swipe, a spider's bite, a Ravager's charge, a bee's sting and Quicksilver's blitz never touch Wanda. The sphere takes the blow like an arrow: it costs the shield what it would have done to her (a diamond sword 7, a Warden's swipe 30; the blow that breaks the shield is stopped too), red sparks fly where it struck, the sphere rings, and the attacker is thrown back out of the dome (a creature that can't be knocked back, like the Warden, stays, and whoever Mjolnir pins is held where it is). A shield that is still forming stops nothing. Thor's blows are stopped like anyone's, and the God of Thunder's lightning doesn't leap from them. On a server with PvP off a player's blow can't hurt her anyway, so it costs the shield nothing. Her own blows and her beam still work out of the dome, and what is not a blow still gets through: falling, hunger, fire, lava, drowning, the void, `/kill`, magic and potions, a Guardian's beam, thorns and a Warden's sonic boom.
+* **Explosion damage is reduced by 75%.** The 75% the shield takes away is what wears it down. If less strength is left than that, the shield shatters and the rest gets through.
 * **Cost:** it burns hunger quickly while held (about 1 food point every 2 seconds), while it forms too. When the hunger bar is empty, the shield collapses and has to recharge.
 * **HUD:** while it forms it shows "forming". Once it is up it shows what is left of its strength (green, then yellow, then red) and the seconds it can still be held, and after it drops it shows the cooldown. The sphere flickers as it weakens or when its time is nearly up. Her arms gather across her chest while it forms and are thrown open as it completes (let go of earlier, she only lowers them).
 
@@ -109,6 +110,7 @@ Press **N** again, while you have a Hex, to open the **Hex Control** screen:
 
 * Allow or block each online player.
 * Allow or block creatures (mobs and animals).
+* Tell [your Vision](#the-vision-of-the-hex) to follow you or to hold his post.
 * Make the Hex bigger or smaller (radius 8 to 96 by default).
 * Dissolve the Hex (or press **Sneak + N**).
 
@@ -131,7 +133,35 @@ Other rules of the wall:
 * Anyone **with powers** (a hero) and bosses (the Ender Dragon, the Wither, the Warden and the Elder Guardian) can't be killed by the wall. They are thrown back as if they hit glass, unless Wanda allowed them in. Phasing doesn't get Vision through: it is a wall of reality, not of stone.
 * Creative and Spectator players pass through.
 * Pets owned by an allowed player pass through safely.
+* **Vision can't leave a standing Hex**, whether or not you let him in: see below.
+
+#### Vision can't leave your Hex
+
+You are in control of the Hex, and in *WandaVision* Vision starts to come apart at the edge of Westview. So a player with Vision's power (White Vision too) who is inside a standing Hex **can't leave it**. Walking, flying, phasing, portals and every teleport out (Ender Pearls, Chorus Fruit, the Bifrost, Loki's Tesseract, the Witches' Road, Tommy's Vibrate) are refused at the wall, even when you let him in.
+
+* At the wall Vision **comes apart**: pieces of him flake off in orange and yellow with a crackling sound, he is thrown back inside, and he is told "Wanda's Hex holds you: only she can let you go".
+* It hurts him a little: **1 heart** the first time, and 1 heart more for every push within 3 seconds of the last, up to **4 hearts**. However hard he leans on the wall it bites at most twice a second. It never kills him (the last half heart is never taken), and it starts over after 3 seconds without pushing. These are `scarlet_witch.hexHoldDamage` and `scarlet_witch.hexHoldDamageMax`.
+* **White Vision doesn't come apart**: the wall just throws him back, like glass, and doesn't hurt him. He is held in all the same.
+* **He can escape by hurting you.** When you are **badly hurt** (30% of your health or less, `scarlet_witch.hexHoldReleaseHealth`) your Hex can no longer hold him and he can walk out, allowed in or not; if he **kills** you, your Hex dissolves and he is free anyway. With you gone from the world (logged out) nobody holds him either.
+* **He is also free** when the Hex dissolves, when you shrink it past him (the wall then runs inside him, and he is not dragged back), and if he is in Creative or Spectator.
+* Getting **into** a Hex keeps the old rules, for both looks: your permission lets him in, and without it he is thrown back like any hero.
+
+#### The Vision of the Hex
+
+*"When Wanda raises the Hex, Vision appears and attacks whoever she tells him to."* When you raise a Hex, a **Vision appears beside you**, as if you brought him back to life inside it.
+
+* **Look.** He is drawn like Vision: Vision's skin and yellow cape, and the Mind Stone glowing in his forehead (brighter while he fires). He floats and flies, and has poses of his own for hovering, flying (leaning into it, arms swept back, cape streaming), standing guard and punching.
+* **His place.** He follows you inside the Hex and **can never leave it**: the wall holds him exactly as it holds Vision. There is one per Hex, and he is there as long as it stands.
+* **He protects you** like a tamed wolf. He goes for whatever attacks you, whatever you attack, whatever hits him, and whatever you point him at (below). Up close he fights with **dense punches**: 12 damage (6 hearts), about one a second. From a way off he fires a short **Mind Stone beam**: 4 damage a hit, two hits a second, 16 blocks. He has 80 health (40 hearts; an Iron Golem has 100) and 8 armor.
+* **He never harms** you, players you allowed into the Hex, the pets of either, other Visions, or Creative and Spectator players, and no player at all on a server with PvP off. Your Chaos Beam and blows pass him by, and telekinesis can't lift him.
+* **Orders.** The **Z** key, *Vision, That One!* (it can be changed under *Options, Controls, Key Binds, Enhanced Powers*):
+  * **Look at a creature and press Z**: he goes for that one, whatever else he is doing.
+  * **Look at nothing and press Z**: he comes back to your side.
+  * **Sneak + Z**: he holds his post where he is, or follows you again. The Hex Control screen has the same choice as a button, *Vision: follows you / holds his post*, and the Hex remembers it.
+* **If he falls** he fades to nothing, and you **rebuild him 60 seconds later** while the Hex stands. He fades away when the Hex dissolves, and when you leave (log out or change dimension); your Hex raises him again when you are back. Nothing of him is saved.
+
+![The Vision of the Hex](images/hex-vision.png)
 
 ## Numbers you can change
 
-Wanda's flight speed, the beam's damage, range and Nausea, the shield's cost, wind-up, strength, time limit, cooldowns and explosion factor, how far she can lift blocks and how hard they may be, and the Hex's default, smallest and largest radius and its death chance are the `scarlet_witch.*` options on [Server Configuration](Server-Configuration).
+Wanda's flight speed, the beam's damage, range and Nausea, the shield's cost, wind-up, strength, time limit, cooldowns and explosion factor, how far she can lift blocks and how hard they may be, and the Hex's default, smallest and largest radius, its death chance and how hard it bites a Vision who pushes against it are the `scarlet_witch.*` options on [Server Configuration](Server-Configuration). The Vision of the Hex (his health, punch and beam, how long you need to rebuild him, and turning him off) is the `hex_vision.*` options.

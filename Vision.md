@@ -32,7 +32,7 @@ Hold **Loki's Scepter** in one hand and the core in the other, and use the scept
 
 | # | Key | Ability | How it works |
 |---|---|---|---|
-| 1 | **R** (hold) | Mind Stone Beam | A pale gold beam from the stone in his forehead, 32 blocks long: 6 damage per hit (two hits per second). Hits creatures, players, the Ender Dragon and End Crystals. |
+| 1 | **R** (hold) | Mind Stone Beam | A pale gold beam from the stone in his forehead, 32 blocks long: 6 damage per hit (two hits per second). Hits creatures, players, the Ender Dragon and End Crystals. The stone sings its own chime-hum as the beam starts. |
 | 2 | **G** (toggle) | Flight | Survival flight at 0.08, upright and calm. You can also double-tap **Space**. |
 | 3 | **V** (toggle) | Phase | Become intangible: walk and float **through walls, floors and creatures**. Nothing can hurt you and projectiles pass through you, but you can't attack or fire the beam. You float instead of falling. You can't turn solid again inside a block (if you are only a little sunk into the floor, you rise out of it). Phasing doesn't get you through Wanda's Hex wall: it is a wall of reality, not of stone. |
 | 4 | **B** (toggle) | Density | Become as hard as diamond: +12 armor, no knockback, +6 punch damage with heavy knockback. Too heavy to fly, 30% slower, and he falls faster. Phasing ends density, and you can't turn dense while phased. |
@@ -43,6 +43,12 @@ Hold **Loki's Scepter** in one hand and the core in the other, and use the scept
 ![Vision phasing through a wall](images/vision-phase.png)
 
 ![Vision in his WandaVision human disguise](images/vision-disguise.png)
+
+## Wanda's Hex holds him
+
+Inside a standing Hex, Vision **can't leave it**, in either look, whether or not Wanda let him in: in *WandaVision* he starts to come apart at the edge of Westview. Walking, flying, phasing, portals and every teleport out are refused at the wall. He comes apart a little there (pieces flake off in orange and yellow, with a crackle), is thrown back inside and told "Wanda's Hex holds you: only she can let you go". It costs him 1 heart the first time and up to 4 hearts if he keeps pushing, and never kills him. White Vision doesn't come apart: he is only thrown back, unhurt. **To escape, hurt Wanda badly** (30% of her health or less) or defeat her: then her Hex can't hold him. He is also free when the Hex dissolves, when Wanda shrinks it past him or leaves the world, and in Creative or Spectator. Getting in needs Wanda's permission, as for any hero. Wanda's Hex also brings a Vision of its own to fight at her side. All of it is on [Scarlet Witch](Scarlet-Witch).
+
+![Vision coming apart at the wall of Wanda's Hex](images/vision-held.png)
 
 ## Numbers you can change
 

@@ -52,6 +52,22 @@ Section `[scarlet_witch]`. The hero's page is [Scarlet Witch](Scarlet-Witch).
 | `scarlet_witch.hexMinRadius` | `8` | 4 to 256 | Smallest radius Wanda can shrink her Hex to in Hex Control. |
 | `scarlet_witch.hexMaxRadius` | `96` | 4 to 256 | Largest radius Wanda can grow her Hex to in Hex Control. |
 | `scarlet_witch.hexDeathChance` | `0.95` | 0.0 to 1.0 | Chance that a creature without powers dies when it crosses the Hex wall without Wanda's permission (0.95 = 95%). The rest survive. |
+| `scarlet_witch.hexHoldDamage` | `2.0` | 0.0 to 20.0 | Damage Vision takes the first time he is thrown back at the wall of a Hex he is inside (2 = one heart). He can't leave a standing Hex, and comes apart a little at its edge; it never kills him. |
+| `scarlet_witch.hexHoldDamageMax` | `8.0` | 0.0 to 40.0 | The most one throw back at the wall can do to Vision. Each time he pushes again within three seconds it grows by `hexHoldDamage`, up to this; it never takes his last half heart. |
+| `scarlet_witch.hexHoldReleaseHealth` | `0.3` | 0.0 to 1.0 | A badly hurt Wanda can no longer hold Vision in her Hex: at or below this share of her health (0.3 = 30%) he can leave it. Her death (which dissolves the Hex) always frees him; 0 = only that does. |
+
+## The Vision of the Hex
+
+Section `[hex_vision]`. When Wanda raises a Hex, a Vision appears to fight at her side (see [Scarlet Witch](Scarlet-Witch#the-vision-of-the-hex)).
+
+| Option | Default | Allowed values | Meaning |
+|---|---|---|---|
+| `hex_vision.enabled` | `true` | `true` or `false` | If `true` (the default), a Hex brings a Vision to fight at Wanda's side while it stands. If `false`, no Hex does. |
+| `hex_vision.health` | `80.0` | 1.0 to 1000.0 | Health of the Vision of the Hex (an Iron Golem has 100; 80 = 40 hearts). |
+| `hex_vision.punchDamage` | `12.0` | 0.0 to 100.0 | Damage of one of his dense punches, about one a second (12 = 6 hearts). |
+| `hex_vision.beamDamage` | `4.0` | 0.0 to 100.0 | Damage per hit of his Mind Stone beam, two hits a second. |
+| `hex_vision.beamRange` | `16` | 2 to 64 | How far (in blocks) his Mind Stone beam reaches. Up close he punches instead. |
+| `hex_vision.rebuildTicks` | `1200` | 20 to 72000 | How long, in ticks, Wanda needs to rebuild him after he falls, while the Hex stands (1200 = a minute). |
 
 ## Vision
 
@@ -115,14 +131,16 @@ Section `[thor]`. The hero's page is [Thor](Thor).
 | `thor.anyoneWorthy` | `false` | `true` or `false` | If `true`, everyone is worthy of Mjolnir. If `false` (the default), only Thor, Vision, Creative and Spectator players and those who have earned the *Hero of the Village* advancement are worthy: they can claim a Mjolnir nobody owns yet, and lift it. |
 | `thor.mjolnirOwnerOnly` | `true` | `true` or `false` | If `true` (the default), each Mjolnir belongs to the first worthy player who lifts it, and only they can lift it from then on (Creative and Spectator players always can, without taking it). If `false`, Mjolnirs are never claimed: the old rule, where any worthy player can lift any Mjolnir. Stormbreaker is never bound to anyone. |
 | `thor.throwDamage` | `10.0` | 0.0 to 100.0 | Damage of a thrown Mjolnir, both ways. |
-| `thor.stormbreakerThrowDamage` | `12.0` | 0.0 to 100.0 | Damage of a thrown Stormbreaker, both ways. |
+| `thor.stormbreakerThrowDamage` | `12.0` | 0.0 to 100.0 | Damage of a thrown Stormbreaker, both ways (a fifth more than Mjolnir's). |
 | `thor.throwRange` | `40` | 4 to 128 | How far (in blocks) a thrown Mjolnir or Stormbreaker flies before it turns back. |
 | `thor.recallRange` | `64` | 4 to 256 | How far away (in blocks) Thor can call Mjolnir or Stormbreaker back from. |
-| `thor.beamDamage` | `2.0` | 0.0 to 100.0 | Damage of one hit of Thor's lightning beam, bare-handed (2 = one heart). Mjolnir or Stormbreaker in hand multiplies it by `thor.beamWeaponMultiplier`, the God of Thunder by `thor.godOfThunderBeamMultiplier` on top. |
+| `thor.beamDamage` | `2.0` | 0.0 to 100.0 | Damage of one hit of Thor's lightning beam, bare-handed (2 = one heart). Mjolnir in hand multiplies it by `thor.beamWeaponMultiplier`, Stormbreaker by `thor.stormbreakerBeamMultiplier`, the God of Thunder by `thor.godOfThunderBeamMultiplier` on top. |
 | `thor.beamInterval` | `5` | 1 to 40 | Ticks between two hits of the lightning beam (5 = four hits a second). The beam ignores the creature's damage cooldown, so every hit lands. |
 | `thor.beamRange` | `24` | 4 to 128 | How far (in blocks) Thor's lightning beam reaches bare-handed. |
-| `thor.beamWeaponRange` | `48` | 4 to 256 | How far (in blocks) the beam reaches with Mjolnir or Stormbreaker in hand. |
-| `thor.beamWeaponMultiplier` | `2.0` | 1.0 to 20.0 | What Mjolnir or Stormbreaker in hand multiplies the beam's damage by. (With one in hand the first hit on each creature also has the usual effects of lightning on it.) |
+| `thor.beamWeaponRange` | `48` | 4 to 256 | How far (in blocks) the beam reaches with Mjolnir in hand. |
+| `thor.stormbreakerBeamRange` | `58` | 4 to 256 | How far (in blocks) the beam reaches with Stormbreaker in hand (a fifth farther than Mjolnir's). |
+| `thor.beamWeaponMultiplier` | `2.0` | 1.0 to 20.0 | What Mjolnir in hand multiplies the beam's damage by. (With Mjolnir or Stormbreaker in hand the first hit on each creature also has the usual effects of lightning on it.) |
+| `thor.stormbreakerBeamMultiplier` | `2.4` | 1.0 to 20.0 | What Stormbreaker in hand multiplies the beam's damage by (a fifth more than Mjolnir's). |
 | `thor.godOfThunderBeamMultiplier` | `1.5` | 1.0 to 20.0 | What the God of Thunder multiplies the beam's damage by. Every hit also arcs to the next two creatures nearby. |
 | `thor.beamExhaustion` | `0.03` | 0.0 to 4.0 | Food exhaustion per tick while the lightning beam is fired (4.0 = 1 food point). |
 | `thor.godOfThunderExhaustion` | `0.04` | 0.0 to 4.0 | Food exhaustion per tick while the God of Thunder is unleashed (4.0 = 1 food point). |
@@ -144,8 +162,8 @@ Item, block and entity tags under `data/enhanced/tags/` decide what the powers a
 | `enhanced:cannot_be_snatched` | item | Items that speedsters can't snatch (Mjolnir). |
 | `enhanced:magnetic_entities` | entity type | Creatures and vehicles made of metal that Magneto can lift (the Iron Golem, minecarts). |
 | `enhanced:metallic_projectiles` | entity type | Projectiles the Magnetic Shield catches. |
-| `enhanced:telekinesis_immune` | entity type | Creatures too powerful to lift (the Ender Dragon, the Wither, the Warden, the Elder Guardian), and the fragments of a shattered Mjolnir. |
-| `enhanced:hex_resistant` | entity type | Bosses the Hex wall can't kill: it throws them back instead. |
+| `enhanced:telekinesis_immune` | entity type | Creatures too powerful to lift (the Ender Dragon, the Wither, the Warden, the Elder Guardian), the fragments of a shattered Mjolnir, and the Vision of a Hex. |
+| `enhanced:hex_resistant` | entity type | Bosses the Hex wall can't kill: it throws them back instead (and the Vision of another Hex). |
 | `enhanced:spellbound_immune` | entity type | Creatures Billy's Freeze can't hold (the Ender Dragon, the Wither). |
 | `enhanced:pin_immune` | entity type | Creatures Mjolnir can't pin down (the Ender Dragon, the Wither, the Warden). |
 | `enhanced:confused_immune` | entity type | Creatures Loki's Scepter can't confuse (the Ender Dragon, the Wither, the Warden). |
@@ -154,15 +172,18 @@ Item, block and entity tags under `data/enhanced/tags/` decide what the powers a
 
 The recipes (`data/enhanced/recipe/`) and the loot chances (`data/enhanced/loot_modifiers/`) are datapack files too: see [Items and Crafting](Items-and-Crafting).
 
-## Client options: animations and effects
+## Client options: animations, effects and looks
 
-Three options are about your own game only. They are not synced, and a server can't change them. They live in a second file, **`config/enhanced-client.toml`** in your Minecraft folder (the mod creates it the first time the game starts), in the `[animation]` section. The easiest way to change them is in the game: **Mods → Enhanced → Config**. You can also change a value in any text editor while the game is closed:
+Four options are about your own game only. They are not synced, and a server can't change them. They live in a second file, **`config/enhanced-client.toml`** in your Minecraft folder (the mod creates it the first time the game starts), in the `[animation]` and `[appearance]` sections. The easiest way to change them is in the game: **Mods → Enhanced → Config**. You can also change a value in any text editor while the game is closed:
 
 ```toml
 [animation]
     animations = true
     reducedMotion = false
     flightEffects = true
+
+[appearance]
+    hideHeroArmour = true
 ```
 
 | Option | Setting in the file | Default | What it does |
@@ -170,6 +191,7 @@ Three options are about your own game only. They are not synced, and a server ca
 | Hero animations | `animations` | `true` | The heroes' blended poses, flight, running, abilities and Thor's weapon in his fist. Off: only the usual Minecraft poses. |
 | Reduced motion | `reducedMotion` | `false` | A calmer animation: the hover bob and drift at a third, no trembling hands, jitter or camera shake, and fainter rings. |
 | Flight effects | `flightEffects` | `true` | Ribbons, rings, wind streaks and shockwaves around flying heroes, and the little flourishes of some abilities. Off: only a few trail particles are left. |
+| Hide heroes' armour | `hideHeroArmour` | `true` | Players with a power are drawn without their armour (helmet, chestplate, leggings and boots, with their trims and dye): yours in third person, everyone else's, and in the inventory preview, so it doesn't hide the characters. The armour still protects as usual, and a player with no power looks as they always did. The elytra, a carved pumpkin or a mob head, and the mod's own hero gear (Magneto's Helmet, Wanda's Crown, Quicksilver's Goggles) are always drawn. Off: heroes show their armour like everyone else. |
 
 ## Related
 
