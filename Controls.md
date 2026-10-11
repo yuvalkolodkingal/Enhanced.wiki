@@ -13,9 +13,9 @@ Every hero has five abilities. They are bound to the keys **R, G, V, B, N**, in 
 | [Tommy](Tommy) | Super Speed on/off (sprint) | Disarm Blitz | Whirlwind | Vibrate Through Walls | Molecular Acceleration |
 | [Billy](Billy-and-the-Witches-Road) | Hex Bolt | Flight (toggle) | Telekinesis | Freeze | The Noise (toggle) |
 | [Loki](Loki) | Daggers (Sneak: a fan of three) | Duplicates | Shapeshift | Vanish | Frost Giant (toggle) |
-| [Thor](Thor) | Throw Mjolnir or Stormbreaker, or call it back | Flight (toggle, weapon in hand) | Lightning | God of Thunder (toggle) | Bifrost screen: home, saved places, save this one (Sneak: where you look) |
+| [Thor](Thor) | Throw Mjolnir or Stormbreaker, or call it back (Sneak: shatter Mjolnir) | Flight (toggle, weapon in hand) | Lightning Beam (hold) | God of Thunder (toggle) | Bifrost screen: home, saved places, save this one (Sneak: where you look) |
 
-**Press, hold, toggle.** *Press* abilities fire once per key press. *Hold* abilities (the Chaos Beam, the Shrapnel Storm, the Chaos Shield, the Mind Stone Beam) work for as long as you keep the key down. *Toggle* abilities switch on with one press and off with the next.
+**Press, hold, toggle.** *Press* abilities fire once per key press. *Hold* abilities (the Chaos Beam, the Shrapnel Storm, the Chaos Shield, the Mind Stone Beam, Thor's Lightning Beam) work for as long as you keep the key down (the Chaos Shield also drops by itself after 8 seconds, or when it breaks, and then has to recharge). *Toggle* abilities switch on with one press and off with the next.
 
 The abilities, their cooldowns and costs are explained on each hero's page.
 
@@ -48,10 +48,32 @@ Sneak is the usual Minecraft sneak key (Shift by default).
 | Sneak + **N** as the Scarlet Witch | Dissolves your Hex. |
 | Sneak + **R** as Quicksilver | Turns Super Speed on or off, instead of Quicksilver Time. |
 | Sneak + **R** as Loki | Throws a fan of three daggers. |
+| Sneak + **R** as Thor, with Mjolnir in hand | Shatters Mjolnir into fragments that strike his enemies (with Stormbreaker it throws it, as R does). |
+| Sneak + right-click on a creature or player, with Mjolnir in hand | Pins them down under Mjolnir. Right-click them again, without Sneak, to lift it (only its owner can). |
 | Sneak + **N** as Thor | Opens the Bifrost to the spot you look at. |
 | Sneak + **H** | Previous look. |
 
 With telekinesis, pressing the key again **launches** what you hold.
+
+## Thor's beam, shatter and pin, step by step
+
+**The lightning beam (hold V)**
+
+1. Look at what you want to hit.
+2. Press **V** and keep holding it. Lightning shoots from your hand (or from the head of Mjolnir or Stormbreaker, if you hold one) and hits the first creature it meets, again and again, for as long as you hold the key.
+3. Let go of **V** to stop. With Mjolnir or Stormbreaker in hand the beam reaches farther and hits harder, and as the God of Thunder (**B**) harder still. It uses a little food, and it stops when your hunger bar is empty.
+
+**Shattering Mjolnir (Sneak + R)**
+
+1. Hold Mjolnir in your hand, and hold **Sneak** (Shift).
+2. Press **R**. Mjolnir bursts into glowing pieces that fly at the enemies near you, hit them and fly back. If nobody is near, they fly out in a ring and come straight back.
+3. When the last piece is home, Mjolnir is whole in your hand again. Press **R** while it is in pieces to call them home at once. You can shatter it again after 15 seconds. (Stormbreaker doesn't shatter: Sneak + **R** just throws it.)
+
+**Pinning someone down (Sneak + right-click)**
+
+1. Hold Mjolnir in your hand, and hold **Sneak**.
+2. Right-click a creature or player. Mjolnir lies down on their chest and they can't move, jump, fly or teleport.
+3. To lift it again, right-click them again without Sneak, or press **R** to call it back. Only Mjolnir's owner can, and it lets go by itself after a minute. Bosses can't be pinned. See [Thor](Thor).
 
 ## The HUD
 
