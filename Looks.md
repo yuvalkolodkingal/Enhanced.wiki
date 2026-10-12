@@ -1,8 +1,8 @@
 # Looks
 
-A **look** is one of a hero's outfits. Each look has its own skin, its own cape (a few have none) and its own colour for the hero's energy and magic. The abilities are the same in every look: a look changes how a hero appears, not what the hero can do.
+A **look** is one of a hero's outfits. Each look has its own skin, its own cape (a few have none) and its own colour for the hero's energy and magic. The abilities are the same in every look: a look changes how a hero appears, not what the hero can do. (The one exception is Spider-Man, whose suits also differ in protection, and only the Iron Spider has his legs.)
 
-Vision, Tommy, Billy, Loki and Thor have several looks. Magneto, the Scarlet Witch and Quicksilver have one suit each, which they put on with their helmet, crown or goggles.
+Vision, Tommy, Billy, Loki, Thor, the Phoenix, Spider-Man, Thanos, Ultron and Apocalypse have several looks. Magneto, the Scarlet Witch and Quicksilver have one suit each, which they put on with their helmet, crown or goggles.
 
 ## Switching looks
 
@@ -64,6 +64,58 @@ Frost Giant is ability 5 (**N**) in every look of Loki.
 | **Love and Thunder, helmet** | `love_and_thunder_helmet` | The same suit with the winged helmet Thor puts on for the fight at New Asgard: gold with blue stripes, wing panels on the sides, a bird's head over the brow and a face guard with a nose ridge. His eyes still show (and glow as the God of Thunder) and his long hair comes out below it. |
 | **Mighty Thor (Jane Foster)** | `mighty_thor` | Jane Foster as the Mighty Thor. |
 | **Your own skin** | `own` | Thor's powers in your own skin. |
+
+### Phoenix ([page](Phoenix))
+
+| Look | Id | What it is |
+|---|---|---|
+| **X-Men: Apocalypse** (default) | `apocalypse` | The blue uniform of the last scene of *X-Men: Apocalypse* (a brighter blue with grey side panels and two yellow stripes, a yellow collar, a black belt and black gloves and boots) and red hair in big waves. Her power is the gold and orange of the Phoenix fire. |
+| **Spider-Man: Brand New Day** | `brand_new_day` | The hooded telepath of the film: an olive hood with a mustard lining over a ginger fringe, a mustard hoodie, a dark worn leather jacket with an orange topstitch and a brass zipper, freckles and silver rings. The generic sparks of this look (the awakening, the look change) are gold with a pale green. |
+| **Your own skin** | `own` | The Phoenix's powers and colours in your own skin. |
+
+Her eyes glow **violet** while she reads minds, senses them, takes one over or freezes the field, and **burn gold** while she charges the Phoenix Burst, in every look. The fire of the Burst stays gold and orange in the Brand New Day look too.
+
+### Spider-Man ([page](Spider-Man))
+
+| Look | Id | What it is |
+|---|---|---|
+| **Homemade Suit (Homecoming)** (default) | `homemade` | The suit Peter makes himself: a red knit mask with round goggles, a red hooded vest with a hand-painted black spider and a brass zipper pull, a blue-grey sweatshirt, fingerless gloves with brass web-shooters on the wrists, baggy sweatpants and red socks. No protection. |
+| **Iron Spider** | `iron_spider` | Tony's nanotech suit: crimson mesh, big white lenses, black armoured bands from the shoulders into a gold hexagon on the chest, gold trim, and a gold circle on the back where four mechanical legs unfold. Armor 14. Magneto can lift it. |
+| **Brand New Day** | `brand_new_day` | The suit Peter sews himself: orange-red and blue, raised silver web lines on the arms and legs, and a big black spider with long thin legs. Armor 8. His webs are organic. |
+| **Your own skin** | `own` | Spider-Man's powers in your own skin (the legs, the eyes and the webs still show). |
+
+The webs are always silver-white, in every look; the look gives the colour of the title and the look-change burst (the Iron Spider's is gold). In every suit the lenses **go black with a dark red glint** while the Black Eyes last, and in the Iron Spider they close to **two red slits** in Instant Kill. Spider-Man is the one hero whose looks differ in **protection**: it comes with the suit and works at once when you change it, even in the air.
+
+### Thanos ([page](Thanos#playing-thanos))
+
+| Look | Id | What it is |
+|---|---|---|
+| **Infinity War** (default) | `infinity_war` | The Titan of *Infinity War*: bare purple arms, the navy quilted tunic with its gold collar, a gold belt, olive trousers and a gold knee plate. |
+| **Endgame: Battle Armor** | `endgame` | The Thanos of 2014: the gold helmet with its crest, the huge gold shoulders, the plum breastplate and the greaves. |
+| **Your own skin** | `own` | Thanos's powers in your own skin. |
+
+The Infinity Gauntlet is drawn on the left arm in every look, your own skin included. The energy of each stone has its own colour (purple, blue, red, orange, green) whatever the look.
+
+### Ultron ([page](Ultron))
+
+| Look | Id | What it is |
+|---|---|---|
+| **Ultron Prime (Age of Ultron)** (default) | `prime` | The body of *Age of Ultron*: gunmetal plates with silver edges, bronze pipes at the neck, shoulders and knees, a ridged helmet with a crest and curved antennae, narrow red-orange eyes, a dark red mouth and red lights in the chest. His plasma is amber-gold with a red edge. |
+| **Ultron Sentry** | `sentry` | A Sentry under his control: matte black plates, a smooth domed head with two thin blade antennae, a ribbed spine, a round red cheek light and cyan palms. His plasma is blue. |
+| **VisionQuest (the human avatar)** | `human` | The human Ultron of *VisionQuest*: long grey-white hair and beard, dark-rimmed glasses, a long dark coat. His plasma is red, and his eyes do not glow. |
+| **Your own skin** | `own` | Ultron's powers in your own skin. |
+
+The eyes of Prime and the Sentry glow, and the flight, the Gravity Pull and the Slam are pale blue in every look.
+
+### Apocalypse ([page](Apocalypse#looks))
+
+| Look | Id | What it is |
+|---|---|---|
+| **X-Men: Apocalypse (1983)** (default) | `apocalypse` | The first mutant of *X-Men: Apocalypse*: teal-blue skin with blank white eyes, a domed gunmetal cap engraved with a leaf on the brow, ribbed black cables down both sides of the face, a wide pewter lace collar and shoulder plates, dark verdigris armour with a glowing cyan glyph on the chest, black gloves and a hooded teal cloak. The eyes glow white-gold. |
+| **En Sabah Nur (3600 BC)** | `en_sabah_nur` | The ancient god-king in gold: a falcon-beaked helm with red cabochon eyes, a broad collar of gold, teal, lapis and red, teal chevrons on gold armour, a pleated kilt and sandals. The eyes glow red. |
+| **Your own skin** | `own` | Apocalypse's powers in your own skin. |
+
+The golden shield, the violet portal and the ochre sand are the same in every look.
 
 ### Magneto, the Scarlet Witch and Quicksilver
 

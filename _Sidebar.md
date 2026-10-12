@@ -15,6 +15,11 @@
 * [Billy and the Witches' Road](Billy-and-the-Witches-Road)
 * [Loki](Loki)
 * [Thor](Thor)
+* [Phoenix](Phoenix)
+* [Spider-Man](Spider-Man)
+* [Thanos](Thanos)
+* [Ultron](Ultron)
+* [Apocalypse](Apocalypse)
 
 **Reference**
 
@@ -44,6 +49,11 @@
 * [בילי ודרך המכשפות](Billy-and-the-Witches-Road-HE)
 * [לוקי](Loki-HE)
 * [ת'ור](Thor-HE)
+* [הפניקס](Phoenix-HE)
+* [ספיידרמן](Spider-Man-HE)
+* [תאנוס](Thanos-HE)
+* [אולטרון](Ultron-HE)
+* [אפוקליפסה](Apocalypse-HE)
 
 **מידע**
 
