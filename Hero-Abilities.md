@@ -62,7 +62,7 @@ See [Vision](Vision) for the full story of each ability.
 |---|---|---|---|---|
 | **Mind Stone Beam** `vision.mind_beam` | **R** (hold) | — | 2 a point | Hold: a golden beam from your forehead. |
 | **Phase** `vision.phase` | **V** (on/off) | — | 15 (no slider) | A switch: float through walls, floors and attacks like a ghost (you float even without Flight). |
-| **Density** `vision.density` | **B** (on/off) | — | 5 (no slider) | A switch: heavy as a building: hard to hurt, you hit hard, and you cannot fly. |
+| **Charged Beam** `vision.charged_beam` | **B** (hold, release) | — | 5 (no slider) | Hold to charge, release to fire: more charge, more damage and reach; a tap is weak; then a cooldown. (A hero saved with the old **Density** `vision.density` has this one instead.) |
 | **Human Disguise** `vision.disguise` | **N** (on/off) | — | 5 (no slider) | A switch: look like an ordinary person. |
 | **Synthetic Body** `vision.body` | no key (always on) | — | 1 a point | Always: more health and armour, never hungry, never out of breath, made of metal (Magneto can lift you). New in 3.4. |
 
@@ -365,6 +365,20 @@ New in 3.8. See [Love](Love) for the full story of each ability.
 | **Eye Laser** `love.eye_laser` | **B** (hold) | — | 2 a point | Hold: a purple beam from your eyes that burns. |
 | **Bifrost** `love.bifrost` | **N** (press) | Bifrost to where you look (press) | 2 a point | Open the Bifrost with your axe in hand. Sneak: straight to where you look. A world power. |
 | **Daughter of Thor** `love.body` | no key (always on) | — | 2 a point | 16 hearts; **worthy of Mjolnir**. |
+
+### Jim Hammond (7)
+
+New in 3.17. See [Jim Hammond](Jim-Hammond) for the full story of each ability.
+
+| Ability | Key | Strength | What it does |
+|---|---|---|---|
+| **Fire Beam** `jim_hammond.fire_beam` | **R** (hold) | 5 | Tap: a weak beam; hold to charge: more damage and reach, it burns the ground, and charged enough it turns the ground to magma. |
+| **Fireball** `jim_hammond.fireball` | **V** | 5 | Throw a ball of fire: it hurts and sets alight what it hits and leaves fire on the ground. |
+| **Nova Flame** `jim_hammond.nova_flame` | **B** (hold) | 5 | Gather your energy at your jewel; when it is full one huge fire beam pours from it for a moment, sweeping where you look (far more damage and reach than the Fire Beam, burning, magma along its path); then a long cooldown. |
+| **Human Disguise** `jim_hammond.human_disguise` | **N** (on/off) | none | A switch: look human, or as the android. |
+| **Android Body** `jim_hammond.body` | body | 5 | Almost as durable as Vision, and you heal five times as fast. |
+| **Fire Immunity** `jim_hammond.fire_immunity` | body | none | Fire, lava, burning, magma and fire attacks cannot hurt you. |
+| **Burning Body** `jim_hammond.flame_body` | body | none | While you fly your whole body burns; whoever strikes you is set alight. |
 
 ## The Infinity Stones (3.6)
 

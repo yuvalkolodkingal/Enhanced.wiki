@@ -9,6 +9,8 @@ The file has one section per hero (a boss has a section for his fight and one fo
     hexDeathChance = 0.95
 ```
 
+**Changing the settings in the game (3.17).** An operator does not need the file: `/enhanced config set <section.key> <value>` (also `get`, `reset`, `list`; Tab completes every key, see [Commands](Commands#the-servers-settings-enhanced-config)) changes any option listed here, and `/enhanced config` opens the mod's settings screen, where an operator on a server now edits the **Server Options** too (the same sections, tooltips, Undo and Reset as in a world of your own). Each change is checked by the server (who asks, and whether the value is within the option's range), used at once, written to this file and sent to every player; a value out of range is refused and nothing changes. Players who are not operators see the server's options greyed out, as before.
+
 Every number has an allowed range, and a value outside it is reset to the default when the file is loaded. A *tick* is 1/20 of a second. Food exhaustion of 4.0 costs 1 food point (one drumstick half). Flying speeds are in Minecraft's own units, where Creative flight is 0.05.
 
 The mod has no server option for anything that is not listed here. Everything else (what counts as metal, what can be lifted, which bosses resist) is decided by datapack tags: see [Datapack tags](#datapack-tags) below.
@@ -2112,6 +2114,12 @@ Section `[avengers_tower]` (3.8): the Suit Displays and Tech Cases of the tower,
 | `avengers_tower.refit` | `true` | `true` or `false` | Whether towers generated before 3.8 get the new armoury at run time. |
 | `avengers_tower.refitRadius` | `96` | 16 to 512 | Radius (blocks) round a player in which old towers are refitted. |
 | `avengers_tower.refitIntervalTicks` | `100` | 20 to 12000 | Ticks between two looks for old towers near a player (100 = 5 seconds). |
+
+## Jim Hammond
+
+Section `[jim]` (3.17), page [Jim Hammond](Jim-Hammond): `healthBonus` (8) and `armorBonus` (6) of his body, `regenMultiplier` (5), `attackerBurnSeconds` (6), `flightSpeed` (0.08), `flamesWhileFlying`, `sourceCodeReplacesHero`; the Fire Beam: `beamChargeTicks` (40), `beamTapTicks`, `beamCooldown`, `beamMinDamage` / `beamMaxDamage`, `beamMinRange` / `beamMaxRange`, `beamMaxWidth`, `beamBurnSeconds`, `beamFire`, `magma`, `magmaMinCharge` (0.8), `magmaRadius`; the fireballs: `fireballDamage`, `fireballSpeed`, `fireballCooldown`, `fireballBurnSeconds`, `fireballRange`, `fireballFire`; the Nova Flame: `novaChargeTicks` (60), `novaDurationTicks` (36), `novaRange` (96), `novaWidth` (2.2), `novaDamage` (16 a hit), `novaBurnSeconds`, `novaMagma`, `novaMagmaRadius`, `novaCooldown` (1800), `novaCancelCooldown`, `novaFire`; the solar charge: `solarCharge` (on; off makes his attacks free), `solarCapacity` (1000), `solarFillSun` (5 a tick), `solarFillShade` (1), `beamTapCost` (20), `beamFullCost` (150), `fireballCost` (30), `novaCost` (700), `novaMinCharge` (700). Source Code Vision burns while he flies with `vision.source_code_flight_fire` (on).
+
+Vision's Charged Beam is `[vision.charged_beam]` (3.17: `chargeTicks`, `tapTicks`, `cooldown`, `minDamage` / `maxDamage`, `minRange` / `maxRange`, `maxWidth`, and for his Source Code look `explosionMinRadius`, `explosionMaxRadius`, `explosionMaxDamage`, `explosionBreaksBlocks`); the Source Code's fire is `vision.solar_jewel.beamFire` and `sourceCodeBurnSeconds`.
 
 ## Eternity and Love
 
