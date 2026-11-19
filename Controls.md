@@ -35,7 +35,7 @@ Every hero has five abilities (Doctor Strange has a sixth, on **Y**). They are b
 | [Red Hulk](Red-Hulk) (3.8) | Ground Smash (Sneak: Grab & Slam) | Heat Wave (Sneak: Roar) | Super Jump (hold, let go; Sneak: Bound) | Anger Burst, from 50 anger (Sneak, hold: Energy Absorb) | Transform: Ross ↔ Red Hulk |
 | [Iron Man](Iron-Man) (3.8) | The worn suit's R (Mark 1: Flamethrower, hold; Mark 3: Repulsor, Sneak: Double-Hand Blast; Mark 5: Repulsor; Mark 50: Nano Repulsor, Sneak: Nano Blade; Mark 85: Boosted Repulsors, Sneak: Energy Blades on/off; Hulkbuster: Rapid Punch Combo) | Flight (toggle; Mark 1: Rocket Boost) | The suit's V (Unibeam, hold; Mark 1: Arm Rocket; Mark 85: Giant Chest Laser; Hulkbuster: Heavy Unibeam) | The suit's B (Mark 1: Brace, hold; Mark 3: Flares; Mark 5: Dash Punch; Mark 50: Nano Shield, hold; Mark 85: Giant Energy Shield, hold, Sneak: Lightning Refocuser; Hulkbuster: Grab & Throw) | The suit's N (Mark 1: Heavy Punch; Mark 3: Mini-Missiles; Mark 5: Laser Burst; Mark 50: Nano Cannon, hold and let go; Mark 85: Homing Mini-Missiles, Sneak: Nanotech Drones; Hulkbuster: Veronica) |
 | [Falcon](Falcon) (3.8) | Wrist Blasters (Sneak: Wrist Rocket) | Flight (toggle; Sneak: Glide on/off) | Dive (Sneak: Boost Climb) | Wing Shield (hold; Sneak: Wing Slash) | Redwing (Sneak: Redwing Strike) |
-| [Jim Hammond](Jim-Hammond) (3.17) | Fire Beam (tap, or hold to charge) | Flight (toggle) | Fireball | Nova Flame (hold to charge) | Human Disguise (toggle) |
+| [Jim Hammond](Jim-Hammond) (3.17) | Fire Beam (hold: continuous beam) | Flight (toggle) | Fireball | Nova Flame (hold to charge, release to fire) | Human Disguise (toggle) |
 | [Love](Love) (3.8) | Axe Throw, with Stormbreaker (Sneak: Thunder Strike) | Flight (toggle, Stormbreaker in hand) | Lightning (hold) | Eye Laser (hold) | Bifrost screen, with the axe (Sneak: where you look) |
 | [A custom hero](Hero-Creator) | Whatever power you put on the key in the [Hero Creator](Hero-Creator#6-put-them-on-the-keys-plain-or-sneak), and on **Sneak +** the key (3.4) | | | | |
 
@@ -365,6 +365,8 @@ The panel of your powers can be drawn in six styles. Choose one in the settings 
 | **Comic panels** | A slanted name banner and one comic cell per power that fills with ink as it recharges. |
 | **Scroll** | A scroll pinned to the corner. |
 | **Cluster** | A small cluster of tiles and nothing else. |
+
+**Always-on powers** (3.17): the passive lines of the panel (a custom hero's *Always on* list, Captain America's super-soldier line) do not need to be shown all the time. In the settings (*Show always-on powers on the HUD*) choose **Always**, **Briefly** (the default: for 8 seconds when you join, become the hero or change loadout or look, then they fade out) or **Never**. Ability rows, cooldowns, meters and charges always show. A custom hero's passives are in the one *Always on* line of its panel; the super-soldier line is only for Captain America himself.
 
 The new styles sit in the top-right corner (*Panel on the right* off: top-left), under the status effect icons, and follow the *Reduced motion* setting. Each power has its own symbol; a custom hero's powers show their initials.
 
